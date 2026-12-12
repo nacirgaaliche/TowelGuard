@@ -1,0 +1,14 @@
+# Backend Laravel
+backend/vendor/
+backend/.env
+backend/storage/logs/*.log
+backend/bootstrap/cache/*.php
+backend/node_modules/
+
+# Frontend React
+frontend/node_modules/
+frontend/dist/
+
+# Général
+.DS_Store
+*.log
